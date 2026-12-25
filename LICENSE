@@ -1,0 +1,39 @@
+PA-DSFormer V1.0
+
+Copyright (c) 2026 PA-DSFormer contributors
+
+This repository contains components governed by different licenses.
+
+The original project-specific contributions that are not subject to third-party license restrictions are licensed under the MIT License below.
+
+The reused boundary project portions remain under the MIT License in licenses/Boundary.txt. DSCNet-derived portions retain the MIT License in licenses/DSCNet.txt.
+
+Covered SegFormer materials and derivative works remain subject to the NVIDIA Source Code License in licenses/SegFormer.txt, including its non-commercial research or evaluation use restriction.
+
+See THIRD_PARTY.md for additional attribution and licensing information. All applicable third-party copyright and license notices must be retained.
+
+No additional rights to model weights or datasets are granted by this license.
+
+---
+
+MIT License
+
+Copyright (c) 2026 PA-DSFormer contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
